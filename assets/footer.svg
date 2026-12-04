@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="100%" role="img" aria-label="Footer wave">
+<defs>
+  <linearGradient id="fw" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset=".5" stop-color="#7C3AED"/><stop offset="1" stop-color="#DB2777"/></linearGradient>
+</defs>
+<style>
+  .w{animation:m linear infinite}
+  @keyframes m{from{transform:translateX(0)}to{transform:translateX(-300px)}}
+  .q{font:600 20px 'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;fill:#ffffff;letter-spacing:.3px}
+  .s{font:400 14px ui-monospace, SFMono-Regular, 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace;fill:#E2E8F0;opacity:.85}
+</style>
+<path class="w" style="animation-duration:14s" d="M-600 70q75.0 -18 150.0 0 t150.0 0q75.0 -18 150.0 0 t150.0 0q75.0 -18 150.0 0 t150.0 0q75.0 -18 150.0 0 t150.0 0q75.0 -18 150.0 0 t150.0 0q75.0 -18 150.0 0 t150.0 0q75.0 -18 150.0 0 t150.0 0q75.0 -18 150.0 0 t150.0 0V170H-600Z" fill="url(#fw)" opacity=".35"/>
+<path class="w" style="animation-duration:9s" d="M-450 84q75.0 -14 150.0 0 t150.0 0q75.0 -14 150.0 0 t150.0 0q75.0 -14 150.0 0 t150.0 0q75.0 -14 150.0 0 t150.0 0q75.0 -14 150.0 0 t150.0 0q75.0 -14 150.0 0 t150.0 0q75.0 -14 150.0 0 t150.0 0q75.0 -14 150.0 0 t150.0 0V170H-450Z" fill="url(#fw)" opacity=".55"/>
+<path class="w" style="animation-duration:6s" d="M-540 98q75.0 -10 150.0 0 t150.0 0q75.0 -10 150.0 0 t150.0 0q75.0 -10 150.0 0 t150.0 0q75.0 -10 150.0 0 t150.0 0q75.0 -10 150.0 0 t150.0 0q75.0 -10 150.0 0 t150.0 0q75.0 -10 150.0 0 t150.0 0q75.0 -10 150.0 0 t150.0 0V170H-540Z" fill="url(#fw)"/>
+<text x="600.0" y="136" text-anchor="middle" class="q">Models are commodities. Systems are the product.</text>
+<text x="600.0" y="160" text-anchor="middle" class="s">thanks for scrolling - let's build something intelligent</text>
+</svg>
