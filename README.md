@@ -39,24 +39,24 @@ class HrushikeshDas(AIEngineer):
 
 ```mermaid
 flowchart TD
-    U(["👤 User / App"]) --> GW["🛡️ AI Gateway<br/>auth · rate limits · PII guard"]
-    GW --> OR{"🧠 Orchestrator<br/>LangGraph agent"}
-    OR <-->|plan| PL["📋 Planner<br/>task decomposition"]
-    OR -->|retrieve| RAG[("🔎 Hybrid RAG<br/>dense + BM25 + rerank")]
-    OR -->|act| TL["🔧 Tools via MCP<br/>APIs · SQL · code exec"]
-    RAG --> LLM[["⚡ LLM Router<br/>GPT · Claude · Llama · Mistral"]]
+    U(["👤 User / App"]) --> GW["🛡️ AI Gateway<br/>auth · PII guard"]
+    GW --> OR{{"🧠 Agent Orchestrator<br/>plan · act · reflect"}}
+    OR -->|retrieve| RAG[("🔎 Hybrid RAG<br/>vector + BM25")]
+    OR -->|act| TL["🔧 MCP Tools<br/>APIs · SQL · code"]
+    OR <-->|recall| MEM[("🧩 Memory<br/>short + long term")]
+    RAG --> LLM[["⚡ LLM Router<br/>GPT · Claude · Llama"]]
     TL --> LLM
-    LLM --> EV{"✅ Guardrails & Evals<br/>groundedness · safety"}
-    LLM -.->|traces| OBS[("📈 Observability<br/>cost · latency · drift")]
+    LLM --> EV{{"✅ Guardrails + Evals<br/>groundedness · safety"}}
+    LLM -.->|traces| OBS[("📈 Observability<br/>cost · latency")]
     EV -.->|"fail → reflect"| OR
-    EV ==>|"pass → grounded answer"| ANS(["💬 Response"])
+    EV ==>|pass| ANS(["💬 Grounded answer"])
 
     classDef core fill:#1E1B4B,stroke:#A78BFA,stroke-width:2px,color:#F8FAFC
     classDef data fill:#083344,stroke:#22D3EE,stroke-width:2px,color:#F8FAFC
     classDef safe fill:#3B0764,stroke:#F472B6,stroke-width:2px,color:#F8FAFC
     classDef io fill:#052E16,stroke:#34D399,stroke-width:2px,color:#F8FAFC
-    class OR,PL,LLM core
-    class RAG,TL,OBS data
+    class OR,LLM core
+    class RAG,TL,MEM,OBS data
     class GW,EV safe
     class U,ANS io
 ```
