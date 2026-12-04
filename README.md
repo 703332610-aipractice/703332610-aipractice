@@ -5,6 +5,7 @@
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=703332610-aipractice&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views"/>
   <a href="https://github.com/703332610-aipractice?tab=followers"><img src="https://img.shields.io/github/followers/703332610-aipractice?label=FOLLOWERS&style=for-the-badge&logo=github&color=0B1124&logoColor=white" alt="Followers"/></a>
+  <a href="https://www.linkedin.com/in/hrushikesh-das-468101171"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:703332610@genpact.com"><img src="https://img.shields.io/badge/EMAIL-ME-F472B6?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/OPEN%20TO-GenAI%20COLLABS-22D3EE?style=for-the-badge&logo=sparkfun&logoColor=white" alt="Open to GenAI collaborations"/>
 </p>
