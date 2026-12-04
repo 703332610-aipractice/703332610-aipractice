@@ -37,29 +37,11 @@ class HrushikeshDas(AIEngineer):
 
 <h2 align="center">🏗️ How I Architect GenAI Systems</h2>
 
-```mermaid
-flowchart TD
-    U(["👤 User / App"]) --> GW["🛡️ AI Gateway<br/>auth · PII guard"]
-    GW --> OR{{"🧠 Agent Orchestrator<br/>plan · act · reflect"}}
-    OR -->|retrieve| RAG[("🔎 Hybrid RAG<br/>vector + BM25")]
-    OR -->|act| TL["🔧 MCP Tools<br/>APIs · SQL · code"]
-    OR <-->|recall| MEM[("🧩 Memory<br/>short + long term")]
-    RAG --> LLM[["⚡ LLM Router<br/>GPT · Claude · Llama"]]
-    TL --> LLM
-    LLM --> EV{{"✅ Guardrails + Evals<br/>groundedness · safety"}}
-    LLM -.->|traces| OBS[("📈 Observability<br/>cost · latency")]
-    EV -.->|"fail → reflect"| OR
-    EV ==>|pass| ANS(["💬 Grounded answer"])
-
-    classDef core fill:#1E1B4B,stroke:#A78BFA,stroke-width:2px,color:#F8FAFC
-    classDef data fill:#083344,stroke:#22D3EE,stroke-width:2px,color:#F8FAFC
-    classDef safe fill:#3B0764,stroke:#F472B6,stroke-width:2px,color:#F8FAFC
-    classDef io fill:#052E16,stroke:#34D399,stroke-width:2px,color:#F8FAFC
-    class OR,LLM core
-    class RAG,TL,MEM,OBS data
-    class GW,EV safe
-    class U,ANS io
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/architecture-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/architecture-light.svg"/>
+  <img src="assets/architecture-light.svg" alt="GenAI platform reference architecture: clients, AI gateway, LangGraph agent orchestrator with planner and memory, hybrid search, MCP tools, LLM router over GPT-4o, Claude, Llama and SLMs, guardrails and evals, and an LLMOps observability layer" width="100%"/>
+</picture>
 
 <h2 align="center">🎯 What I Bring to the Table</h2>
 
